@@ -46,7 +46,7 @@
         android:hasFragileUserData="true"
         android:icon="@mipmap/ic_launcher"
         android:isGame="true"
-        android:label="@string/aerix_app_label"
+        android:label="Technox Launcher"
         android:process=":launcher"
         android:resizeableActivity="true"
         android:roundIcon="@mipmap/ic_launcher_round"
@@ -66,7 +66,7 @@
         <activity
             android:name="net.kdt.pojavlaunch.TestStorageActivity"
             android:exported="true"
-            android:label="@string/aerix_app_label"
+            android:label="Technox Launcher"
             android:launchMode="singleTop"
             android:screenOrientation="sensorLandscape"
             android:theme="@style/Aerix.SplashScreen">
