@@ -164,7 +164,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "net.al.aerixlauncher"
+        applicationId "com.soumava.technoxlauncher"
         minSdkVersion 23
         targetSdkVersion 36
         versionCode AERIX_VERSION_CODE
