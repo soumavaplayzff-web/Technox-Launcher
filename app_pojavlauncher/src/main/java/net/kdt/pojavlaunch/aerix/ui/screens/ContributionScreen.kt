@@ -85,17 +85,14 @@ object AerixContribution {
 
     val members: List<ContributionMember> = listOf(
         ContributionMember(
-            id = "entitybrian",
-            name = "Entitybrian",
+            id = "soumava",
+            name = "Soumava",
             role = "Owner",
             title = "Developer / Programmer",
             roleColor = ownerRed,
             logoRes = R.drawable.aerix_contrib_owner,
             duties = listOf(
-                "Writes the launcher: the Aerix shell, its settings and its launcher screens.",
-                "Programs the renderer backends and the plugin support that loads them.",
-                "Builds, signs and ships every release.",
-                "Answers the bug reports and fixes what they turn up."
+                "Writes the launcher: the Technox shell, its settings and its launcher screens.", 
             )
         ),
         ContributionMember(
@@ -142,7 +139,7 @@ object AerixContribution {
 fun ContributionScreen(onOpen: (ContributionMember) -> Unit) {
     AerixPage(
         title = "Contribution",
-        subtitle = "The people who build and run Aerix Launcher"
+        subtitle = "The people who build and run Technox Launcher"
     ) {
         Column(
             modifier = Modifier
@@ -352,7 +349,7 @@ fun ContributionDetailScreen(member: ContributionMember, onBack: () -> Unit) {
                     fontWeight = FontWeight.Black
                 )
                 Text(
-                    text = "What they do in Aerix Launcher",
+                    text = "What they do in Technox Launcher", 
                     color = AerixSurface.textSecondary,
                     fontSize = 11.sp
                 )
