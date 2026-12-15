@@ -58,7 +58,7 @@ import net.kdt.pojavlaunch.aerix.components.SectionLabel
 import net.kdt.pojavlaunch.aerix.theme.AerixSpacing
 import net.kdt.pojavlaunch.aerix.theme.AerixSurface
 
-private const val TARGET_SOURCE_URL = "https://github.com/entitybrian69-bit/Aerix-launcher"
+private const val TARGET_SOURCE_URL = "https://github.com/soumavaplayzff-web/Technox-Launcher"
 private const val UI_SOURCE_URL = "https://github.com/entitybrian69-bit/mirai-launcher-"
 private const val LICENSE_URL = "https://www.gnu.org/licenses/gpl-3.0.html"
 
