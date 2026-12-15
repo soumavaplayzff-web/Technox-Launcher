@@ -282,7 +282,7 @@ private fun FontStylesTab(activity: FragmentActivity) {
                     Column(Modifier.weight(1f)) {
                         Text(choice.label, fontFamily = previewFamily, fontSize = 16.sp,
                             color = AerixSurface.textPrimary, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                        Text("Aerix Launcher · Aa 123", fontFamily = previewFamily, fontSize = 12.sp,
+                        Text("Technox Launcher · Aa 123", fontFamily = previewFamily, fontSize = 12.sp,
                             color = AerixSurface.textSecondary, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                     RadioButton(selected = active, onClick = { AerixFonts.select(activity, choice) },
@@ -1702,14 +1702,14 @@ private fun AboutInfoTabContent(activity: FragmentActivity) {
                     AboutRowCard(
                         iconRes = R.drawable.ic_aerix_mark,
                         iconTint = Color.Unspecified,
-                        title = "Aerix Launcher",
+                        title = "Technox Launcher",
                         subtitle = "Launcher Version: ${BuildConfig.VERSION_NAME}",
                         actions = {
                             AboutPillButton("Check for Updates", accent) {
                                 showUpdateDialog = true
                             }
                             AboutPillButton("Project Link", accent) {
-                                PojavNavigator.openUrl(activity, "https://github.com/entitybrian69-bit/Aerix-launcher")
+                                PojavNavigator.openUrl(activity, "https://github.com/soumavaplayzff-web/Technox-Launcher")
                             }
                             AboutPillButton("Discord", accent) {
                                 PojavNavigator.openDiscord(activity)
@@ -1720,11 +1720,11 @@ private fun AboutInfoTabContent(activity: FragmentActivity) {
                     AboutRowCard(
                         iconRes = R.drawable.aerix_img_avatar_entitybrian,
                         iconTint = Color.Unspecified,
-                        title = "entitybrian",
-                        subtitle = "Owner and maintainer of Aerix Launcher.",
+                        title = "Soumava",
+                        subtitle = "Owner and maintainer of Technox Launcher.",
                         actions = {
                             AboutPillButton("GitHub profile", accent) {
-                                PojavNavigator.openUrl(activity, "https://github.com/entitybrian69-bit")
+                                PojavNavigator.openUrl(activity, "https://github.com/soumavaplayzff-web")
                             }
                         }
                     )
