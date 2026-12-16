@@ -217,7 +217,7 @@ fun HomeScreen(activity: FragmentActivity, navigate: (LauncherSection) -> Unit) 
     // recent worlds below them, and the docked 3D skin card with its own PLAY on the right. The
     // character stage that replaced it is the Clean skin. Reading the preference as Compose state is
     // what makes the switch repaint the home page on the spot, with no restart.
-    if (AerixPreferences.uiStyle == AerixLauncherUiStyle.PREMIUM) {
+    if (AerixPreferences.uiStyle != AerixLauncherUiStyle.CLEAN) 
         val accent = AerixThemeManager.currentAccent()
         val taskCount = PojavTaskBridge.taskCount
         val recent = remember(instances, selected) {
@@ -336,9 +336,6 @@ private fun HomeCharacterStage(
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(stageGap)
     ) {
-        AerixUiStyleSwitch(
-            modifier = Modifier.fillMaxWidth().padding(horizontal = stagePadding, vertical = AerixSpacing.xxs)
-        )
         Row(
             modifier = Modifier.fillMaxWidth().padding(horizontal = stagePadding, vertical = AerixSpacing.xs),
             verticalAlignment = Alignment.CenterVertically,
@@ -348,7 +345,7 @@ private fun HomeCharacterStage(
                 Text(if (clean) "CHARACTER" else "YOUR CHARACTER", color = AerixSurface.textSecondary,
                     fontSize = if (clean) 9.sp else 10.sp,
                     fontWeight = FontWeight.ExtraBold, letterSpacing = 1.4.sp)
-                Text(account?.username ?: "Aerix", color = AerixSurface.textPrimary,
+                Text(account?.username ?: "Technox", color = AerixSurface.textPrimary,
                     style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold, maxLines = 1)
             }
             Surface(
