@@ -629,6 +629,10 @@ private fun SocialRailItem(
 }
 
 // ---- sign in ------------------------------------------------------------------------------
+private val TechnoxGold = Color(0xFFFFC107)
+private val TechnoxGoldLight = Color(0xFFFFE082)
+private val TechnoxObsidian = Color(0xFF0E0D0A)
+private val TechnoxGoldBorder = Color(0x88FFD54F)
 
 @Composable
 private fun SocialSignIn(activity: FragmentActivity) {
@@ -636,7 +640,6 @@ private fun SocialSignIn(activity: FragmentActivity) {
     var address by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
     var working by remember { mutableStateOf(false) }
-    val accent = AerixThemeManager.currentAccent()
 
     fun submit(create: Boolean) {
         if (address.isBlank() || password.length < 6) {
@@ -655,14 +658,19 @@ private fun SocialSignIn(activity: FragmentActivity) {
         }
     }
 
-    Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+    Box(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(Color(0xFF080705)),
+        contentAlignment = Alignment.Center
+    ) {
         Surface(
             shape = RoundedCornerShape(AerixRadii.panel),
-            color = AerixSurface.panelRaised,
-            border = BorderStroke(AerixSpacing.hairline, AerixSurface.border),
+            color = TechnoxObsidian.copy(alpha = 0.94f),
+            border = BorderStroke(1.5.dp, TechnoxGoldBorder),
             modifier = Modifier.liquidGlass(
                 shape = RoundedCornerShape(AerixRadii.panel),
-                tint = AerixSurface.panelGlassTint,
+                tint = TechnoxGold.copy(alpha = 0.14f),
                 strength = 1f,
                 elevation = AerixMetrics.glassFloatingElevation
             )
@@ -680,31 +688,31 @@ private fun SocialSignIn(activity: FragmentActivity) {
                         modifier = Modifier
                             .size(40.dp)
                             .clip(RoundedCornerShape(AerixRadii.control))
-                            .background(accent.copy(alpha = 0.18f))
-                            .border(BorderStroke(AerixSpacing.hairline, accent.copy(alpha = 0.55f)), RoundedCornerShape(AerixRadii.control))
-                            .liquidGlass(RoundedCornerShape(AerixRadii.control), tint = accent, strength = 0.7f),
+                            .background(TechnoxGold.copy(alpha = 0.22f))
+                            .border(BorderStroke(1.dp, TechnoxGold), RoundedCornerShape(AerixRadii.control))
+                            .liquidGlass(RoundedCornerShape(AerixRadii.control), tint = TechnoxGold, strength = 0.7f),
                         contentAlignment = Alignment.Center
                     ) {
                         Icon(
                             painter = painterResource(R.drawable.ic_aerix_mark),
                             contentDescription = null,
-                            tint = Color.Unspecified,
+                            tint = TechnoxGold,
                             modifier = Modifier.size(24.dp)
                         )
                     }
                     Spacer(Modifier.height(10.dp))
                     Text(
-                        "Aerix Social",
+                        "Technox Social",
                         fontSize = 19.sp,
                         fontWeight = FontWeight.ExtraBold,
-                        color = AerixSurface.textPrimary
+                        color = TechnoxGold
                     )
                     Spacer(Modifier.height(3.dp))
                     Text(
                         "Parties, Realtime chat, LFG and friends — in launcher and in game",
                         fontSize = 11.sp,
                         lineHeight = 15.sp,
-                        color = AerixSurface.textSecondary
+                        color = TechnoxGoldLight.copy(alpha = 0.85f)
                     )
                 }
 
@@ -752,7 +760,7 @@ private fun SocialSignIn(activity: FragmentActivity) {
                             "Create an account",
                             fontSize = 12.sp,
                             fontWeight = FontWeight.Bold,
-                            color = AerixSurface.accent,
+                            color = TechnoxGold,
                             modifier = Modifier
                                 .padding(horizontal = 4.dp, vertical = 2.dp)
                                 .clickable { if (!working) submit(true) }
@@ -760,7 +768,7 @@ private fun SocialSignIn(activity: FragmentActivity) {
                         Text(
                             "Forgot password?",
                             fontSize = 12.sp,
-                            color = AerixSurface.textSecondary,
+                            color = TechnoxGoldLight.copy(alpha = 0.78f),
                             modifier = Modifier
                                 .padding(horizontal = 4.dp, vertical = 2.dp)
                                 .clickable {
@@ -789,7 +797,7 @@ private fun SocialSignIn(activity: FragmentActivity) {
                             "Resend confirmation email",
                             fontSize = 12.sp,
                             fontWeight = FontWeight.Bold,
-                            color = AerixSurface.accent,
+                            color = TechnoxGold,
                             modifier = Modifier
                                 .padding(horizontal = 4.dp, vertical = 2.dp)
                                 .clickable {
@@ -809,7 +817,6 @@ private fun SocialSignIn(activity: FragmentActivity) {
         }
     }
 }
-
 // ---- Friends QoL (Pinned, Nicknames, Recent Players, Blocked, Same-Version Nudge) --------
 
 private enum class FriendsSubTab(val label: String) {
