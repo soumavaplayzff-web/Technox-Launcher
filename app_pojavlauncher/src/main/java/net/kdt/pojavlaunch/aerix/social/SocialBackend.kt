@@ -65,9 +65,8 @@ object SocialBackend {
     private const val THIRTY_DAYS_MS = 30L * 24L * 60L * 60L * 1000L
 
     /** The Aerix social project. Both values are public; row-level security protects the rows. */
-    const val PROJECT_URL = "https://lktupxfszfefsoyksfkg.supabase.co"
-    const val PUBLISHABLE_KEY = "sb_publishable_mA8stbSVwAg4Il3xgHDH5g_9a7WwojI"
-
+    const val PROJECT_URL = "https://atycwxhxthrcrkioxemd.supabase.co"
+const val PUBLISHABLE_KEY = "sb_publishable_EVH4AAmxcVhkJ5CKAigKJw_X88pFQzN"
     /** The scheme the browser comes back on after a Google sign-in (see the manifest). */
     const val OAUTH_REDIRECT = "aerix-social://auth"
 
