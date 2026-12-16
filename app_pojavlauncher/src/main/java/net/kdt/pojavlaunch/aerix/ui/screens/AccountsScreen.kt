@@ -315,12 +315,12 @@ fun AccountsScreen(activity: FragmentActivity) {
                     onClick = { AerixNav.navigate(LauncherSection.ADD_ACCOUNT) }
                 )
                 MiraiTopAccountPill(
-                    text = "Aerix",
+                    text = "Technox",
                     onClick = {
                         if (net.kdt.pojavlaunch.aerix.social.SocialBackend.signedIn) {
                             AuthType.AERIX.createAuth().createAccount(PojavAccountBridge, "")
                         } else {
-                            Toast.makeText(activity, "Sign in to Aerix Social and choose a game name first", Toast.LENGTH_LONG).show()
+                            Toast.makeText(activity, "Sign in to Technox Social and choose a game name first", Toast.LENGTH_LONG).show()
                             AerixNav.navigate(LauncherSection.SOCIALS)
                         }
                     }
